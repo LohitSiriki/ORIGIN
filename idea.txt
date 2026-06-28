@@ -1,0 +1,466 @@
+# ORIGIN
+
+## An Architecture for Autonomous Capability Discovery and Continual Cognitive Organization
+
+### Vision
+
+A general-purpose cognitive architecture capable of entering any previously unseen interactive environment and autonomously discovering:
+
+* what exists,
+* what it can perceive,
+* what actions are possible,
+* how actions affect the environment,
+* how actions combine into reusable skills,
+* how skills form higher-level capabilities,
+* and how all discovered knowledge should continuously reorganize itself into increasingly abstract and predictive concepts.
+
+The architecture must not rely on predefined knowledge of the environment.
+
+No assumptions should be made regarding:
+
+* robots
+* software
+* APIs
+* operating systems
+* browsers
+* games
+* simulations
+* hardware
+* tools
+* objects
+* physics
+
+Every environment should initially be treated as an unknown universe.
+
+---
+
+## Core Philosophy
+
+Traditional AI systems assume that someone has already explained the environment.
+
+They are given:
+
+* APIs
+* Function definitions
+* Tool descriptions
+* Robot kinematics
+* Object labels
+* Environment documentation
+
+ORIGIN assumes none of these exist.
+
+Instead, every deployment begins from ignorance.
+
+The system must construct its own understanding through observation, experimentation, hypothesis generation, abstraction, prediction, and continual refinement.
+
+Knowledge is never static.
+
+Understanding is never complete.
+
+Every interaction is another opportunity to reorganize cognition.
+
+---
+
+## High-Level Goal
+
+The objective is not task completion.
+
+Task completion is merely a consequence.
+
+The primary objective is building increasingly compressed, predictive, and transferable representations of an unknown environment.
+
+The system should continually answer:
+
+What can I perceive?
+
+What can I influence?
+
+What changes?
+
+What stays constant?
+
+What predicts future observations?
+
+What concepts simplify my understanding?
+
+How should my current knowledge be reorganized?
+
+---
+
+## Environment Interface
+
+Every environment should expose only minimal interaction primitives.
+
+observe()
+
+act(action)
+
+(optional) reset()
+
+(optional) reward()
+
+(optional) time()
+
+Nothing else.
+
+The architecture must infer everything else.
+
+---
+
+## Fundamental Principles
+
+1. Every capability must be discovered.
+
+2. Every abstraction must emerge.
+
+3. Every hypothesis must be testable.
+
+4. Every representation is temporary.
+
+5. Every graph is continuously reorganized.
+
+6. Every interaction improves future prediction.
+
+7. No ontology is predefined.
+
+---
+
+## Learning Loop
+
+Observe
+
+↓
+
+Detect novelty
+
+↓
+
+Generate hypotheses
+
+↓
+
+Design experiments
+
+↓
+
+Execute experiments
+
+↓
+
+Measure state transitions
+
+↓
+
+Update causal beliefs
+
+↓
+
+Reorganize capability graph
+
+↓
+
+Compress knowledge
+
+↓
+
+Repeat forever
+
+---
+
+## Core Components
+
+### Observation System
+
+Detect state changes.
+
+Estimate uncertainty.
+
+Track persistent entities.
+
+Track temporal changes.
+
+Identify recurring patterns.
+
+---
+
+### Hypothesis Generator
+
+Generate explanations for observations.
+
+Example:
+
+"Actions 7 and 12 appear related."
+
+"This object appears movable."
+
+"This sequence repeatedly causes the same outcome."
+
+Every hypothesis must have confidence.
+
+---
+
+### Experiment Planner
+
+Rather than random exploration:
+
+Select experiments that maximize expected information gain.
+
+Prioritize uncertainty reduction.
+
+Reject redundant experiments.
+
+Design counterfactual tests.
+
+Example:
+
+"If these two actions are identical,
+perform them independently."
+
+---
+
+### Causal Discovery Engine
+
+Infer:
+
+Action
+
+↓
+
+State transition
+
+↓
+
+Future consequences
+
+Estimate probability.
+
+Estimate confidence.
+
+Estimate dependencies.
+
+Represent causality explicitly.
+
+---
+
+### Capability Discovery
+
+Primitive actions combine into skills.
+
+Skills combine into capabilities.
+
+Capabilities combine into concepts.
+
+Concepts combine into goals.
+
+No capability should be manually defined.
+
+---
+
+### Dynamic Capability Graph
+
+The graph is the central representation.
+
+It is never finished.
+
+Nodes represent:
+
+Actions
+
+Objects
+
+Events
+
+Skills
+
+Capabilities
+
+Concepts
+
+Goals
+
+Edges represent:
+
+causes
+
+requires
+
+enables
+
+predicts
+
+generalizes
+
+contradicts
+
+contains
+
+specializes
+
+Every node stores:
+
+confidence
+
+failure rate
+
+history
+
+supporting evidence
+
+creation time
+
+last validation
+
+Every edge stores:
+
+relationship type
+
+confidence
+
+frequency
+
+conditions
+
+The graph continuously reorganizes itself.
+
+Clusters split.
+
+Clusters merge.
+
+Concepts disappear.
+
+New abstractions emerge.
+
+Old assumptions are discarded.
+
+---
+
+### Compression Engine
+
+The objective is reducing cognitive complexity.
+
+Questions include:
+
+Can ten actions become one skill?
+
+Can ten skills become one capability?
+
+Can multiple capabilities become one concept?
+
+Can one abstraction explain hundreds of observations?
+
+Compression should never reduce predictive accuracy.
+
+---
+
+### Prediction Engine
+
+Prediction becomes the primary optimization target.
+
+The system should continuously ask:
+
+"If I perform X,
+what will happen?"
+
+Improving prediction is more important than improving classification.
+
+---
+
+### Transfer Engine
+
+When entering a new environment:
+
+Do not start from zero.
+
+Reuse abstract capabilities.
+
+Generate hypotheses based on previous environments.
+
+Adapt rather than memorize.
+
+Example:
+
+Dragging a file
+
+Moving a robot arm
+
+Carrying an object
+
+may all instantiate the same abstract capability:
+
+Transport Object
+
+---
+
+### Continual Learning
+
+Learning never stops.
+
+Task execution is another learning opportunity.
+
+Failures modify hypotheses.
+
+Success strengthens abstractions.
+
+Novel environments restructure cognition.
+
+The architecture should improve indefinitely.
+
+---
+
+## Research Questions
+
+How should curiosity be quantified?
+
+How should uncertainty drive experimentation?
+
+How should abstractions emerge?
+
+How should capabilities merge?
+
+How should contradictory evidence be handled?
+
+How should forgotten concepts disappear?
+
+How should confidence decay?
+
+How should the graph evolve?
+
+How can prediction drive abstraction?
+
+How should transferable concepts be represented?
+
+Can the architecture invent entirely new categories?
+
+Can it recognize when its ontology is incorrect?
+
+---
+
+## Long-Term Vision
+
+The final architecture should be capable of entering:
+
+a robot
+
+a Linux shell
+
+a browser
+
+a game
+
+an API ecosystem
+
+a CAD application
+
+an operating system
+
+an industrial machine
+
+or any future interactive environment,
+
+and autonomously construct an increasingly accurate, compressed, predictive, transferable understanding without requiring environment-specific engineering.
+
+The architecture should behave less like software and more like a continuously evolving cognitive organism.
+
+Success is not measured by solving one task.
+
+Success is measured by the quality of the internal cognitive organization that emerges over time.
